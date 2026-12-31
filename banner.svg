@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Youssef Erfan, Electrical Engineering Technology student at NJIT">
+<rect width="1000" height="260" rx="14" fill="#0b3b36"/>
+<g fill="none" stroke="#2f8f7f" stroke-width="4"><path d="M640 40h120l40 40h200M640 90h80l50 50h230M700 220h90l40-40h170M860 260v-40l30-30h110"/></g>
+<g fill="#0b3b36" stroke="#f2b84b" stroke-width="5"><circle cx="640" cy="40" r="9"/><circle cx="640" cy="90" r="9"/><circle cx="700" cy="220" r="9"/></g>
+<text x="50" y="118" font-size="66" font-weight="700" fill="#fff">Youssef Erfan</text>
+<text x="50" y="168" font-size="29" fill="#d5ebe6">Electrical Engineering Technology, NJIT</text>
+<text x="50" y="208" font-size="29" fill="#f2b84b">Robotics, electronics and automation</text>
+</svg>
